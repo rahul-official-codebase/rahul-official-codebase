@@ -99,15 +99,14 @@ Learning    : System Design • LLM Ops • Cloud • Distributed Systems
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://images.credly.com/size/680x680/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width=150/>
 
-<img src="https://img.shields.io/badge/AWS-Fundamentals-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg?branch=main" width=150/>
 
-<img src="https://img.shields.io/badge/Microsoft-Azure_Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg?branch=main" width=150 />
 
-<img src="https://img.shields.io/badge/C%2B%2B-Certified-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 
-<!-- Replace with verified Credly / Microsoft Learn links for clickable proof -->
+
 
 </p>
 
